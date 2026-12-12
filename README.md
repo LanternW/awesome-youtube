@@ -46,6 +46,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Social Blade](https://socialblade.com/) — Analytics and statistics for YouTube channels.
 - [Noxinfluencer](https://www.noxinfluencer.com/) — Influencer marketing and analytics platform for YouTube.
 - [Keyword Tool for YouTube](https://keywordtool.io/youtube) — Discover keywords and tags for YouTube videos.
+- [YouTube Shorts Engagement Rate Benchmarks](https://www.nolyn.ai/case-studies/youtube-shorts-engagement-rate-benchmarks) — Compares public likes and comments per view by channel subscriber tier and category.
 
 ## Video Editing Software
 
